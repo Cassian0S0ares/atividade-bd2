@@ -1,0 +1,14 @@
+atividade1:
+SELECT p.nome_professor, p.salario_professor
+FROM tb_professores p
+ORDER BY p.salario_professor DESC;
+
+atividade2:
+SELECT a.nome_aluno, a.idade_aluno
+FROM tb_alunos a
+WHERE a.idade_aluno < 21;
+
+atividade3:
+SELECT p.nome_professor
+FROM tb_professores p 
+WHERE p.email_professor IS NULL;
