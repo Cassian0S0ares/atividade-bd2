@@ -1,0 +1,16 @@
+atividade1: 
+SELECT c.nome_cidade, e.nome_estado
+FROM tb_cidades c
+INNER JOIN tb_estados e on c.cod_estado = e.cod_estado;
+
+atividade2:
+SELECT a.nome_aluno, c.nome_curso, m.data_matricula
+FROM tb_matriculas m
+INNER JOIN tb_alunos a ON m.cod_aluno = a.cod_aluno
+INNER JOIN tb_cursos c ON m.cod_curso = c.cod_curso;
+
+atividade3:
+SELECT a.nome_aluno, m.nota_matricula, p.nome_professor
+FROM tb_matriculas m 
+INNER JOIN tb_alunos a ON m.cod_aluno = a.cod_aluno
+INNER JOIN tb_professores p ON m.cod_professor = p.cod_professor

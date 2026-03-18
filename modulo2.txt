@@ -1,0 +1,15 @@
+atividade1:
+SELECT AVG(a.idade_aluno)
+FROM tb_alunos a;
+
+atividade2:
+SELECT cod_cidade, COUNT(cod_aluno) AS total_alunos
+FROM tb_alunos
+GROUP BY cod_cidade
+HAVING COUNT(cod_cidade) = 1;
+
+atividade3:
+SELECT 
+MAX(c.preco_curso) AS maior_preco,
+MIN(c.preco_curso) AS menor_preco
+FROM tb_cursos c
